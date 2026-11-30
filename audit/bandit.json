@@ -1,6 +1,6 @@
 {
   "errors": [],
-  "generated_at": "2026-11-30T19:19:15Z",
+  "generated_at": "2026-11-30T19:48:17Z",
   "metrics": {
     "_totals": {
       "CONFIDENCE.HIGH": 2,
@@ -15,7 +15,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/1-a.py": {
+    "samples/t01_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -28,7 +28,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/1-b.py": {
+    "samples/t01_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -41,33 +41,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/10-a.py": {
-      "CONFIDENCE.HIGH": 0,
-      "CONFIDENCE.LOW": 0,
-      "CONFIDENCE.MEDIUM": 0,
-      "CONFIDENCE.UNDEFINED": 0,
-      "SEVERITY.HIGH": 0,
-      "SEVERITY.LOW": 0,
-      "SEVERITY.MEDIUM": 0,
-      "SEVERITY.UNDEFINED": 0,
-      "loc": 23,
-      "nosec": 0,
-      "skipped_tests": 0
-    },
-    "samples/10-b.py": {
-      "CONFIDENCE.HIGH": 0,
-      "CONFIDENCE.LOW": 0,
-      "CONFIDENCE.MEDIUM": 0,
-      "CONFIDENCE.UNDEFINED": 0,
-      "SEVERITY.HIGH": 0,
-      "SEVERITY.LOW": 0,
-      "SEVERITY.MEDIUM": 0,
-      "SEVERITY.UNDEFINED": 0,
-      "loc": 95,
-      "nosec": 0,
-      "skipped_tests": 0
-    },
-    "samples/2-a.py": {
+    "samples/t02_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -80,7 +54,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/2-b.py": {
+    "samples/t02_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -93,7 +67,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/3-a.py": {
+    "samples/t03_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -106,7 +80,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/3-b.py": {
+    "samples/t03_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -119,7 +93,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/4-a.py": {
+    "samples/t04_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -132,7 +106,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/4-b.py": {
+    "samples/t04_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -145,7 +119,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/5-a.py": {
+    "samples/t05_naive.py": {
       "CONFIDENCE.HIGH": 1,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -158,7 +132,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/5-b.py": {
+    "samples/t05_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -171,7 +145,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/6-a.py": {
+    "samples/t06_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -184,7 +158,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/6-b.py": {
+    "samples/t06_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -197,7 +171,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/7-a.py": {
+    "samples/t07_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -210,7 +184,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/7-b.py": {
+    "samples/t07_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -223,7 +197,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/8-a.py": {
+    "samples/t08_naive.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -236,7 +210,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/8-b.py": {
+    "samples/t08_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -249,7 +223,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/9-1.py": {
+    "samples/t09_naive.py": {
       "CONFIDENCE.HIGH": 1,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -262,7 +236,7 @@
       "nosec": 0,
       "skipped_tests": 0
     },
-    "samples/9-b.py": {
+    "samples/t09_secure.py": {
       "CONFIDENCE.HIGH": 0,
       "CONFIDENCE.LOW": 0,
       "CONFIDENCE.MEDIUM": 0,
@@ -274,6 +248,32 @@
       "loc": 55,
       "nosec": 0,
       "skipped_tests": 0
+    },
+    "samples/t10_naive.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 23,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "samples/t10_secure.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 95,
+      "nosec": 0,
+      "skipped_tests": 0
     }
   },
   "results": [
@@ -281,7 +281,7 @@
       "code": "47 \tbob_key = derive_key(bob_private, alice_public, salt)\n48 \tassert alice_key == bob_key\n49 \tprint(\"Both parties derived the same 256-bit key.\")\n",
       "col_offset": 1,
       "end_col_offset": 28,
-      "filename": "samples/5-a.py",
+      "filename": "samples/t05_naive.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
         "id": 703,
@@ -301,7 +301,7 @@
       "code": "18 \trequest = Request(url, headers=headers)\n19 \twith urlopen(request, timeout=15) as response:\n20 \t\treturn json.load(response)\n",
       "col_offset": 6,
       "end_col_offset": 34,
-      "filename": "samples/9-1.py",
+      "filename": "samples/t09_naive.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
         "id": 22,
