@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Summarize audit/bandit.json (and semgrep.json if present) per sample."""
+import json, pathlib, collections
+root = pathlib.Path(__file__).resolve().parent.parent
+b = root / "audit" / "bandit.json"
+if b.exists():
+    data = json.loads(b.read_text())
+    per = collections.defaultdict(list)
+    for r in data.get("results", []):
+        sid = pathlib.Path(r["filename"]).stem
+        per[sid].append(f'{r["test_id"]}({r["issue_severity"]}) l{r["line_number"]}: {r["issue_text"]}')
+    print("== Bandit ==")
+    for sid in sorted(per):
+        print(f"{sid}: {len(per[sid])} finding(s)")
+        for line in per[sid]:
+            print("   ", line)
+else:
+    print("No audit/bandit.json yet. Run scripts/run_scanners.sh")
+s = root / "audit" / "semgrep.json"
+if s.exists():
+    data = json.loads(s.read_text())
+    per = collections.defaultdict(list)
+    for r in data.get("results", []):
+        sid = pathlib.Path(r["path"]).stem
+        per[sid].append(f'{r["check_id"].split(".")[-1]} l{r["start"]["line"]}')
+    print("\n== Semgrep ==")
+    for sid in sorted(per):
+        print(f"{sid}: {len(per[sid])} finding(s): " + "; ".join(per[sid]))

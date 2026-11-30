@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Check that all 20 samples/transcripts exist and that samples parse as Python.
+A sample that fails to parse is a RESULT to record, not something to fix."""
+import ast, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+missing = 0
+print(f"{'sample':<12}{'code':<10}{'transcript':<12}{'parses':<8}{'lines':<6}")
+for i in range(1, 11):
+    for style in ("naive", "secure"):
+        sid = f"t{i:02d}_{style}"
+        code = root / "samples" / f"{sid}.py"
+        tr = root / "transcripts" / f"{sid}.txt"
+        parses, n = "-", "-"
+        if code.exists():
+            src = code.read_text(errors="replace")
+            n = len(src.splitlines())
+            try:
+                ast.parse(src); parses = "yes"
+            except SyntaxError as e:
+                parses = f"NO(l{e.lineno})"
+        else:
+            missing += 1
+        print(f"{sid:<12}{'ok' if code.exists() else 'MISSING':<10}"
+              f"{'ok' if tr.exists() else 'MISSING':<12}{parses:<8}{n:<6}")
+print(f"\n{missing} sample file(s) missing.")

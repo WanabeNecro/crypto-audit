@@ -1,0 +1,10 @@
+# Tools for the audit and exploit demos
+bandit
+semgrep
+cryptography
+pyjwt
+bcrypt
+argon2-cffi
+pynacl
+requests
+# Copilot's samples may need others; install what each sample imports.
